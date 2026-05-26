@@ -28,7 +28,7 @@ def main():
             # Call ollama.chat() with model "llama3.2", the messages list, and stream=True
             try:
                 response = ollama.chat(
-                    model="llama3.2",
+                    model="llama3.1",
                     messages=messages,
                     stream=True
                 )

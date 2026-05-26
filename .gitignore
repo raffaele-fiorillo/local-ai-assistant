@@ -1,0 +1,23 @@
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local databases and indexes
+chroma_db/
+
+# Temporary directories and files
+temp_pdfs/
+*.log
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
